@@ -1,0 +1,11 @@
+# Netlify: las imágenes quedan guardadas en el navegador de cada visitante,
+# así la segunda visita carga al instante. Si cambiás una imagen con el mismo nombre,
+# los visitantes la ven nueva como mucho al día siguiente.
+/imagenes/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+# HTML, CSS y JS siempre se revisan, para que cada cambio que subas se vea enseguida.
+/*.css
+  Cache-Control: public, max-age=0, must-revalidate
+/*.js
+  Cache-Control: public, max-age=0, must-revalidate

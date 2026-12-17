@@ -1,0 +1,19 @@
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+
+# Packages
+*.zip
+*.skill
+
+# Private settings (the template .env only holds a public image path)
+.env.local
+.env.production
+*.key
+*.pem
+aws-recursos.json
+
+# System files
+.DS_Store
+Thumbs.db
